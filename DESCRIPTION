@@ -1,0 +1,30 @@
+Type: Package
+Package: ASRdata
+Title: 'ASReml-R' Datasets
+Version: 0.0.5
+Authors@R: c(
+    person("Salvador", "Gezan", email = "salvador.gezan@vsni.co.uk", role = c("aut", "cre")),
+    person("Giovanni", "Galli", , role = "aut"),
+    person("Vander Fillipe", "de Souza", , role = "aut"),
+    person("Darren", "Murray", , role = "aut"),
+    person("VSN International", email = "support@vsni.co.uk", role = "cph")
+  )
+Description: Provides datasets used in the examples, vignettes and tests of
+    the ASR package suite (e.g., 'ASRgenomics', 'ASRtriala', 'ASRgwas'),
+    including field trials, clinical studies and genomic data (phenotypes,
+    SNP markers, pedigrees and relationship matrices).
+License: MIT + file LICENSE
+VignetteBuilder: knitr
+Depends:
+    R (>= 4.1.0)
+Suggests: 
+    knitr,
+    rmarkdown,
+    spelling,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Language: en-GB
+Config/roxygen2/version: 8.1.1
